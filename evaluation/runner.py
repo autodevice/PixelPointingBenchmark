@@ -19,6 +19,7 @@ MODELS = {
     "haiku": "anthropic/claude-haiku-4-5-20251001",
     "qwen3-vl": "openrouter/qwen/qwen3-vl-235b-a22b-instruct",
     "glm-4.6v": "openrouter/z-ai/glm-4.6v",
+    "moondream3": "moondream/moondream3-preview",
 }
 
 

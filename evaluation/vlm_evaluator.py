@@ -1,11 +1,16 @@
 import re
 import base64
+import json
 import os
 from io import BytesIO
 from typing import Optional, Tuple, Dict, Any
 import litellm
 import numpy as np
+import requests
 from PIL import Image
+
+
+MOONDREAM_POINT_URL = "https://api.moondream.ai/v1/point"
 
 
 class VLMEvaluator:
@@ -39,6 +44,9 @@ class VLMEvaluator:
                 "size": (width, height),
                 "estimated_tokens": int(pixels / 750),
             }
+
+            if "moondream" in self.model.lower():
+                return self._query_moondream(pil_image, prompt, metadata)
 
             prompt = (
                 f"{prompt}\n\n"
@@ -167,6 +175,66 @@ class VLMEvaluator:
         image.save(buffered, format="PNG")
         img_bytes = buffered.getvalue()
         return base64.b64encode(img_bytes).decode("utf-8")
+
+    def _query_moondream(
+        self, pil_image: Image.Image, prompt: str, metadata: Dict[str, Any]
+    ) -> Tuple[Optional[str], Optional[Exception], Optional[Dict[str, Any]]]:
+        """Query Moondream /v1/point endpoint. Coordinates are normalized 0-1; we scale to pixels."""
+        api_key = os.getenv("MOONDREAM_API_KEY")
+        if not api_key:
+            return None, Exception("MOONDREAM_API_KEY not set"), metadata
+
+        width, height = pil_image.size
+        object_desc = self._prompt_to_object(prompt)
+        image_data_url = f"data:image/png;base64,{self._encode_image(pil_image)}"
+
+        try:
+            resp = requests.post(
+                MOONDREAM_POINT_URL,
+                headers={
+                    "Content-Type": "application/json",
+                    "X-Moondream-Auth": api_key,
+                },
+                json={
+                    "image_url": image_data_url,
+                    "object": object_desc,
+                    "model": "moondream3-preview",
+                },
+                timeout=60,
+            )
+        except requests.RequestException as e:
+            return None, Exception(f"Moondream API Error: {e}"), metadata
+
+        if resp.status_code != 200:
+            return None, Exception(
+                f"Moondream API Error ({resp.status_code}): {resp.text[:300]}"
+            ), metadata
+
+        try:
+            data = resp.json()
+        except ValueError:
+            return None, Exception(f"Moondream returned non-JSON: {resp.text[:300]}"), metadata
+
+        points = data.get("points") or []
+        if not points:
+            return json.dumps(data), Exception("Moondream returned no points"), metadata
+
+        p = points[0]
+        x_px = int(round(float(p["x"]) * width))
+        y_px = int(round(float(p["y"]) * height))
+        return f"({x_px}, {y_px})", None, metadata
+
+    @staticmethod
+    def _prompt_to_object(prompt: str) -> str:
+        """Strip pointing-instruction prefixes so Moondream receives a bare object description."""
+        cleaned = prompt.strip()
+        cleaned = re.sub(
+            r"^\s*(please\s+)?(point|click|tap)\s+(to\s+)?(the\s+)?(center\s+of\s+)?(the\s+)?",
+            "",
+            cleaned,
+            flags=re.IGNORECASE,
+        )
+        return cleaned.rstrip(".! ").strip() or prompt
 
     def extract_coordinates(self, response: str) -> Optional[Tuple[int, int]]:
         """Extract coordinates from model response."""

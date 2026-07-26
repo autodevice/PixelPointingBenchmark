@@ -27,6 +27,7 @@ This benchmark evaluates how accurately different VLMs can identify and point to
   - Qwen3-VL (via OpenRouter)
   - GLM-4.6V (via OpenRouter)
   - Gemini 2.5 Flash (via OpenRouter)
+  - Moondream 3 Preview (9B MoE, via Moondream Cloud `/v1/point`)
 - **Multiple Passes**: Run evaluations multiple times to calculate statistics and standard deviation
 - **Non-Overwriting Results**: Results are stored with timestamps, allowing multiple runs without overwriting
 - **Multiple Screen Sizes**: Test models across different screen dimensions and aspect ratios
@@ -61,9 +62,10 @@ pip install -r requirements.txt
    OPENAI_API_KEY=your_openai_key
    GEMINI_API_KEY=your_gemini_key
    OPENROUTER_API_KEY=your_openrouter_key
+   MOONDREAM_API_KEY=your_moondream_key
    ```
    
-   Note: For OpenRouter models (grok-4.1, qwen3-vl, glm-4.6v, gemini-2.5-flash), you need to set `OPENROUTER_API_KEY`.
+   Note: For OpenRouter models (grok-4.1, qwen3-vl, glm-4.6v, gemini-2.5-flash), you need to set `OPENROUTER_API_KEY`. For the `moondream3` model (cloud, 9B MoE), set `MOONDREAM_API_KEY` — the 2B and 0.5B Moondream variants are only available for local inference and are not included here.
 
 ## Usage
 
