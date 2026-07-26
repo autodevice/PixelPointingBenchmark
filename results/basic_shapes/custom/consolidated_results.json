@@ -6,14 +6,14 @@
     "height": 1456
   },
   "models": {
-    "chatgpt": "chatgpt",
-    "gemini3": "gemini3",
-    "gemini3-flash": "gemini3-flash",
-    "glm-4.6v": "glm-4.6v",
-    "haiku": "haiku",
-    "opus": "opus",
-    "qwen3-vl": "qwen3-vl",
-    "sonnet": "sonnet"
+    "fable5": "fable5",
+    "gpt-5.4-mini": "gpt-5.4-mini",
+    "gpt-5.5": "gpt-5.5",
+    "gpt-5.6-luna": "gpt-5.6-luna",
+    "gpt-5.6-sol": "gpt-5.6-sol",
+    "gpt-5.6-terra": "gpt-5.6-terra",
+    "opus5": "opus5",
+    "sonnet5": "sonnet5"
   },
   "tests": [
     {
@@ -25,7 +25,159 @@
       ],
       "image_file": "images/bottom_left_triangle.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                194,
+                1097
+              ],
+              "distance": 11.180339887498949,
+              "response": "(194, 1097)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
+            },
+            {
+              "predicted_coords": [
+                203,
+                1090
+              ],
+              "distance": 2.23606797749979,
+              "response": "(203, 1090)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
+            },
+            {
+              "predicted_coords": [
+                207,
+                1090
+              ],
+              "distance": 3.605551275463989,
+              "response": "(207, 1090)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                204,
+                1121
+              ],
+              "distance": 29.0,
+              "response": "(204, 1121)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1121
+              ],
+              "distance": 29.0,
+              "response": "(204, 1121)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-terra": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
           "predictions": [
             {
               "predicted_coords": [
@@ -36,7 +188,132 @@
               "response": "(205, 1120)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1120
+              ],
+              "distance": 28.0,
+              "response": "(204, 1120)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                204,
+                1119
+              ],
+              "distance": 27.0,
+              "response": "(204, 1119)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1118
+              ],
+              "distance": 26.0,
+              "response": "(204, 1118)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1119
+              ],
+              "distance": 27.0,
+              "response": "(204, 1119)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                205,
+                1100
+              ],
+              "distance": 8.06225774829855,
+              "response": "(205, 1100)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1108
+              ],
+              "distance": 16.0,
+              "response": "(204, 1108)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
+            },
+            {
+              "predicted_coords": [
+                204,
+                1112
+              ],
+              "distance": 20.0,
+              "response": "(204, 1112)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
+            }
+          ],
+          "num_passes": 3
+        },
+        "fable5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                206,
+                1117
+              ],
+              "distance": 25.079872407968907,
+              "response": "(206, 1117)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
+            },
+            {
+              "predicted_coords": [
+                206,
+                1117
+              ],
+              "distance": 25.079872407968907,
+              "response": "(206, 1117)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
             },
             {
               "predicted_coords": [
@@ -46,285 +323,8 @@
               "distance": 27.018512172212592,
               "response": "(205, 1119)",
               "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
-            },
-            {
-              "predicted_coords": [
-                205,
-                1120
-              ],
-              "distance": 28.0178514522438,
-              "response": "(205, 1120)",
-              "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
-            }
-          ],
-          "num_passes": 3
-        },
-        "sonnet": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                205,
-                1095
-              ],
-              "distance": 3.1622776601683795,
-              "response": "(205, 1095)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
-            },
-            {
-              "predicted_coords": [
-                205,
-                1092
-              ],
-              "distance": 1.0,
-              "response": "(205, 1092)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
-            },
-            {
-              "predicted_coords": [
-                205,
-                1093
-              ],
-              "distance": 1.4142135623730951,
-              "response": "(205, 1093)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
-            }
-          ],
-          "num_passes": 3
-        },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                213,
-                1003
-              ],
-              "distance": 89.45389874119518,
-              "response": "(213, 1003)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                213,
-                985
-              ],
-              "distance": 107.37783756436893,
-              "response": "(213, 985)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                213,
-                1003
-              ],
-              "distance": 89.45389874119518,
-              "response": "(213, 1003)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                205,
-                1094
-              ],
-              "distance": 2.23606797749979,
-              "response": "(205, 1094)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                203,
-                1109
-              ],
-              "distance": 17.029386365926403,
-              "response": "(203, 1109)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
-            },
-            {
-              "predicted_coords": [
-                203,
-                1060
-              ],
-              "distance": 32.01562118716424,
-              "response": "(203, 1060)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                202,
-                1177
-              ],
-              "distance": 85.0235261559999,
-              "response": "(202, 1177)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                204,
-                1228
-              ],
-              "distance": 136.0,
-              "response": "(204, 1228)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
-            {
-              "predicted_coords": [
-                201,
-                1155
-              ],
-              "distance": 63.071388124885914,
-              "response": "(201, 1155)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                207,
-                1095
-              ],
-              "distance": 4.242640687119285,
-              "response": "(207, 1095)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
-            },
-            {
-              "predicted_coords": [
-                207,
-                1095
-              ],
-              "distance": 4.242640687119285,
-              "response": "(207, 1095)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
-            },
-            {
-              "predicted_coords": [
-                205,
-                1095
-              ],
-              "distance": 3.1622776601683795,
-              "response": "(205, 1095)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
-            }
-          ],
-          "num_passes": 3
-        },
-        "qwen3-vl": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                231,
-                753
-              ],
-              "distance": 340.073521462639,
-              "response": "(231, 753)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                232,
-                755
-              ],
-              "distance": 338.16120416156554,
-              "response": "(232, 755)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                234,
-                751
-              ],
-              "distance": 342.31710445141357,
-              "response": "(234, 751)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                200,
-                1300
-              ],
-              "distance": 208.0384579831335,
-              "response": "(200, 1300)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                242,
-                760
-              ],
-              "distance": 334.16762260877397,
-              "response": "The coordinates of the center of the yellow triangle in the bottom left are (242, 760).",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
-            },
-            {
-              "predicted_coords": [
-                227,
-                757
-              ],
-              "distance": 335.78862398836566,
-              "response": "The coordinates of the center of the yellow triangle in the bottom left are (227, 757).",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -340,46 +340,220 @@
       ],
       "image_file": "images/low_contrast_button.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
             {
               "predicted_coords": [
-                410,
-                728
+                409,
+                729
               ],
               "distance": 1.0,
-              "response": "(410, 728)",
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
             },
             {
               "predicted_coords": [
-                410,
-                728
+                409,
+                729
               ],
               "distance": 1.0,
-              "response": "(410, 728)",
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
             },
             {
               "predicted_coords": [
                 410,
-                728
+                729
               ],
-              "distance": 1.0,
-              "response": "(410, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
             }
           ],
           "num_passes": 3
         },
-        "sonnet": {
+        "gpt-5.5": {
           "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-terra": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                408,
+                727
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(408, 727)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
             {
               "predicted_coords": [
                 409,
@@ -388,122 +562,24 @@
               "distance": 1.0,
               "response": "(409, 727)",
               "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
             }
           ],
           "num_passes": 3
         },
-        "opus": {
+        "sonnet5": {
           "predictions": [
             {
               "predicted_coords": [
                 409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
+                729
               ],
               "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                500
-              ],
-              "distance": 228.0021929719098,
-              "response": "(410, 500)",
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
-            },
-            {
-              "predicted_coords": [
-                409,
-                501
-              ],
-              "distance": 227.0,
-              "response": "(409, 501)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
             },
             {
               "predicted_coords": [
@@ -514,7 +590,7 @@
               "response": "(409, 727)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
             },
             {
               "predicted_coords": [
@@ -525,121 +601,45 @@
               "response": "(409, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
             }
           ],
           "num_passes": 3
         },
-        "haiku": {
+        "fable5": {
           "predictions": [
             {
               "predicted_coords": [
-                409,
+                408,
                 727
               ],
-              "distance": 1.0,
-              "response": "(409, 727)",
+              "distance": 1.4142135623730951,
+              "response": "(408, 727)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
             },
             {
               "predicted_coords": [
-                409,
+                408,
                 727
               ],
-              "distance": 1.0,
-              "response": "(409, 727)",
+              "distance": 1.4142135623730951,
+              "response": "(408, 727)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
             },
             {
               "predicted_coords": [
-                409,
-                727
-              ],
-              "distance": 1.0,
-              "response": "(409, 727)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
-            }
-          ],
-          "num_passes": 3
-        },
-        "qwen3-vl": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                478,
-                501
-              ],
-              "distance": 237.25513693068902,
-              "response": "(478, 501)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                483,
-                500
-              ],
-              "distance": 239.70815588961506,
-              "response": "(483, 500)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                472,
-                501
-              ],
-              "distance": 235.58013498595335,
-              "response": "(472, 501)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                507,
+                408,
                 728
               ],
-              "distance": 98.0,
-              "response": "The coordinates of the center of the gray button on the gray background are (507, 728).",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                499,
-                728
-              ],
-              "distance": 90.0,
-              "response": "The coordinates of the center of the gray button on the gray background are (499, 728).",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
-            },
-            {
-              "predicted_coords": [
-                499,
-                496
-              ],
-              "distance": 248.8453334905037,
-              "response": "The center of the gray button on the gray background is located at (499, 496).",
+              "distance": 1.0,
+              "response": "(408, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -655,45 +655,121 @@
       ],
       "image_file": "images/middle_x.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                618,
+                365
+              ],
+              "distance": 4.123105625617661,
+              "response": "(618, 365)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
+            },
+            {
+              "predicted_coords": [
+                615,
+                365
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(615, 365)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                615,
+                365
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(615, 365)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
+            },
+            {
+              "predicted_coords": [
+                615,
+                365
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(615, 365)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-terra": {
           "predictions": [
             {
               "predicted_coords": [
                 614,
-                250
+                365
               ],
-              "distance": 114.0,
-              "response": "(614, 250)",
+              "distance": 1.0,
+              "response": "(614, 365)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
             },
             {
               "predicted_coords": [
                 614,
-                250
+                365
               ],
-              "distance": 114.0,
-              "response": "(614, 250)",
+              "distance": 1.0,
+              "response": "(614, 365)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
             },
             {
               "predicted_coords": [
-                749,
-                248
+                614,
+                365
               ],
-              "distance": 177.99157283422156,
-              "response": "(749, 248)",
+              "distance": 1.0,
+              "response": "(614, 365)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
             }
           ],
           "num_passes": 3
         },
-        "sonnet": {
+        "gpt-5.6-luna": {
           "predictions": [
             {
               "predicted_coords": [
@@ -704,7 +780,45 @@
               "response": "(615, 365)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                615,
+                365
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(615, 365)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
             },
             {
               "predicted_coords": [
@@ -715,61 +829,99 @@
               "response": "(615, 365)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
             },
             {
               "predicted_coords": [
                 615,
-                366
+                365
               ],
-              "distance": 2.23606797749979,
-              "response": "(615, 366)",
+              "distance": 1.4142135623730951,
+              "response": "(615, 365)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
             }
           ],
           "num_passes": 3
         },
-        "opus": {
+        "opus5": {
           "predictions": [
             {
               "predicted_coords": [
-                615,
-                330
+                614,
+                362
               ],
-              "distance": 34.0147027033899,
-              "response": "(615, 330)",
+              "distance": 2.0,
+              "response": "(614, 362)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
             },
             {
               "predicted_coords": [
-                615,
-                330
+                614,
+                362
               ],
-              "distance": 34.0147027033899,
-              "response": "(615, 330)",
+              "distance": 2.0,
+              "response": "(614, 362)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
             },
             {
               "predicted_coords": [
-                615,
-                330
+                614,
+                362
               ],
-              "distance": 34.0147027033899,
-              "response": "(615, 330)",
+              "distance": 2.0,
+              "response": "(614, 362)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
             }
           ],
           "num_passes": 3
         },
-        "gemini3": {
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                614,
+                364
+              ],
+              "distance": 0.0,
+              "response": "(614, 364)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
+            },
+            {
+              "predicted_coords": [
+                614,
+                365
+              ],
+              "distance": 1.0,
+              "response": "(614, 365)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
+            }
+          ],
+          "num_passes": 3
+        },
+        "fable5": {
           "predictions": [
             {
               "predicted_coords": [
@@ -780,7 +932,7 @@
               "response": "(615, 364)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
             },
             {
               "predicted_coords": [
@@ -791,7 +943,7 @@
               "response": "(615, 364)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
             },
             {
               "predicted_coords": [
@@ -802,159 +954,7 @@
               "response": "(615, 364)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                610,
-                287
-              ],
-              "distance": 77.10382610480494,
-              "response": "(610, 287)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                596,
-                275
-              ],
-              "distance": 90.80198235721508,
-              "response": "(596, 275)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
-            {
-              "predicted_coords": [
-                627,
-                251
-              ],
-              "distance": 113.7453295744489,
-              "response": "(627, 251)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                615,
-                365
-              ],
-              "distance": 1.4142135623730951,
-              "response": "(615, 365)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
-            },
-            {
-              "predicted_coords": [
-                615,
-                365
-              ],
-              "distance": 1.4142135623730951,
-              "response": "(615, 365)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
-            },
-            {
-              "predicted_coords": [
-                615,
-                365
-              ],
-              "distance": 1.4142135623730951,
-              "response": "(615, 365)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
-            }
-          ],
-          "num_passes": 3
-        },
-        "qwen3-vl": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                714,
-                244
-              ],
-              "distance": 156.20499351813308,
-              "response": "(714, 244)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                744,
-                245
-              ],
-              "distance": 176.24131184259835,
-              "response": "(744, 245)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                737,
-                246
-              ],
-              "distance": 170.4494059831245,
-              "response": "(737, 246)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                735,
-                245
-              ],
-              "distance": 169.7115199389835,
-              "response": "(735, 245)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                740,
-                240
-              ],
-              "distance": 176.7823520603796,
-              "response": "(740, 240)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
-            },
-            {
-              "predicted_coords": [
-                750,
-                250
-              ],
-              "distance": 177.45985461506498,
-              "response": "(750, 250)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -970,18 +970,56 @@
       ],
       "image_file": "images/overlapping_shapes.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
             {
               "predicted_coords": [
-                450,
-                728
+                365,
+                692
               ],
-              "distance": 90.33825324855468,
-              "response": "(450, 728)",
+              "distance": 5.656854249492381,
+              "response": "(365, 692)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
+            },
+            {
+              "predicted_coords": [
+                366,
+                686
+              ],
+              "distance": 3.605551275463989,
+              "response": "(366, 686)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
+            },
+            {
+              "predicted_coords": [
+                364,
+                688
+              ],
+              "distance": 5.0,
+              "response": "(364, 688)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
             },
             {
               "predicted_coords": [
@@ -992,284 +1030,246 @@
               "response": "(370, 689)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
-            },
-            {
-              "predicted_coords": [
-                450,
-                472
-              ],
-              "distance": 230.68810112357335,
-              "response": "(450, 472)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
-            }
-          ],
-          "num_passes": 3
-        },
-        "sonnet": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                368,
-                688
-              ],
-              "distance": 1.0,
-              "response": "(368, 688)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
             },
             {
               "predicted_coords": [
                 370,
-                690
+                689
               ],
-              "distance": 2.23606797749979,
-              "response": "(370, 690)",
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-terra": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                370,
+                688
+              ],
+              "distance": 1.0,
+              "response": "(370, 688)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                371,
+                688
+              ],
+              "distance": 2.0,
+              "response": "(371, 688)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                370,
+                689
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(370, 689)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                369,
+                688
+              ],
+              "distance": 0.0,
+              "response": "(369, 688)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
             },
             {
               "predicted_coords": [
                 369,
-                696
-              ],
-              "distance": 8.0,
-              "response": "(369, 696)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
-            }
-          ],
-          "num_passes": 3
-        },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                370,
-                608
-              ],
-              "distance": 80.00624975587844,
-              "response": "(370, 608)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                378,
-                608
-              ],
-              "distance": 80.50465825031493,
-              "response": "(378, 608)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                370,
-                635
-              ],
-              "distance": 53.009433122794285,
-              "response": "(370, 635)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                451,
                 688
               ],
-              "distance": 82.0,
-              "response": "(451, 688)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                451,
-                728
-              ],
-              "distance": 91.23595782365635,
-              "response": "(451, 728)",
+              "distance": 0.0,
+              "response": "(369, 688)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
             },
             {
               "predicted_coords": [
-                451,
+                369,
                 688
               ],
-              "distance": 82.0,
-              "response": "(451, 688)",
+              "distance": 0.0,
+              "response": "(369, 688)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
             }
           ],
           "num_passes": 3
         },
-        "chatgpt": {
+        "fable5": {
           "predictions": [
             {
               "predicted_coords": [
-                336,
-                824
+                369,
+                688
               ],
-              "distance": 139.94641831786907,
-              "response": "(336, 824)",
+              "distance": 0.0,
+              "response": "(369, 688)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
             },
             {
               "predicted_coords": [
-                337,
-                759
+                369,
+                688
               ],
-              "distance": 77.87810988975015,
-              "response": "(337, 759)",
+              "distance": 0.0,
+              "response": "(369, 688)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
             },
             {
               "predicted_coords": [
-                340,
-                747
+                369,
+                688
               ],
-              "distance": 65.7419196555744,
-              "response": "(340, 747)",
+              "distance": 0.0,
+              "response": "(369, 688)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                370,
-                690
-              ],
-              "distance": 2.23606797749979,
-              "response": "(370, 690)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
-            },
-            {
-              "predicted_coords": [
-                370,
-                690
-              ],
-              "distance": 2.23606797749979,
-              "response": "(370, 690)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
-            },
-            {
-              "predicted_coords": [
-                370,
-                690
-              ],
-              "distance": 2.23606797749979,
-              "response": "(370, 690)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
-            }
-          ],
-          "num_passes": 3
-        },
-        "qwen3-vl": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                436,
-                475
-              ],
-              "distance": 223.28905033610582,
-              "response": "(436, 475)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                440,
-                470
-              ],
-              "distance": 229.2705825002414,
-              "response": "(440, 470)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                449,
-                497
-              ],
-              "distance": 207.07728026029315,
-              "response": "(449, 497)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                447,
-                478
-              ],
-              "distance": 224.01785643113362,
-              "response": "(447, 478)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                445,
-                464
-              ],
-              "distance": 236.5417510715603,
-              "response": "The coordinates of the center of the orange circle that is behind the blue square are (445, 464).",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
-            },
-            {
-              "predicted_coords": [
-                445,
-                472
-              ],
-              "distance": 228.98034850178738,
-              "response": "The center of the orange circle that is behind the blue square is located at (445, 472).",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -1285,67 +1285,257 @@
       ],
       "image_file": "images/simple_circle.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
             {
               "predicted_coords": [
-                500,
-                500
+                406,
+                728
               ],
-              "distance": 245.48930730278255,
-              "response": "(500, 500)",
+              "distance": 3.0,
+              "response": "(406, 728)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
             },
             {
               "predicted_coords": [
-                500,
-                500
+                406,
+                729
               ],
-              "distance": 245.48930730278255,
-              "response": "(500, 500)",
+              "distance": 3.1622776601683795,
+              "response": "(406, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
             },
             {
               "predicted_coords": [
-                500,
-                500
+                404,
+                728
               ],
-              "distance": 245.48930730278255,
-              "response": "(500, 500)",
+              "distance": 5.0,
+              "response": "(404, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
             }
           ],
           "num_passes": 3
         },
-        "sonnet": {
+        "gpt-5.5": {
           "predictions": [
             {
               "predicted_coords": [
-                409,
-                728
+                410,
+                729
               ],
-              "distance": 0.0,
-              "response": "(409, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
             },
             {
               "predicted_coords": [
                 410,
-                728
+                729
               ],
-              "distance": 1.0,
-              "response": "(410, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-terra": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                410,
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                407,
+                728
+              ],
+              "distance": 2.0,
+              "response": "(407, 728)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                407,
+                728
+              ],
+              "distance": 2.0,
+              "response": "(407, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                407,
+                727
+              ],
+              "distance": 2.23606797749979,
+              "response": "(407, 727)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                727
+              ],
+              "distance": 1.0,
+              "response": "(409, 727)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                409,
+                727
+              ],
+              "distance": 1.0,
+              "response": "(409, 727)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
             },
             {
               "predicted_coords": [
@@ -1356,126 +1546,12 @@
               "response": "(409, 727)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
             }
           ],
           "num_passes": 3
         },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                635
-              ],
-              "distance": 93.0,
-              "response": "(409, 635)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                409,
-                635
-              ],
-              "distance": 93.0,
-              "response": "(409, 635)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                409,
-                635
-              ],
-              "distance": 93.0,
-              "response": "(409, 635)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                769
-              ],
-              "distance": 41.0,
-              "response": "(409, 769)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                377,
-                750
-              ],
-              "distance": 38.8329756778952,
-              "response": "(377, 750)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
-            {
-              "predicted_coords": [
-                371,
-                801
-              ],
-              "distance": 82.29823813423954,
-              "response": "(371, 801)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
+        "fable5": {
           "predictions": [
             {
               "predicted_coords": [
@@ -1486,105 +1562,29 @@
               "response": "(410, 728)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
             },
             {
               "predicted_coords": [
                 410,
-                730
+                728
               ],
-              "distance": 2.23606797749979,
-              "response": "(410, 730)",
+              "distance": 1.0,
+              "response": "(410, 728)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
             },
             {
               "predicted_coords": [
                 410,
-                730
-              ],
-              "distance": 2.23606797749979,
-              "response": "(410, 730)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
-            }
-          ],
-          "num_passes": 3
-        },
-        "qwen3-vl": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                498,
-                498
-              ],
-              "distance": 246.6191395654441,
-              "response": "(498, 498)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                497,
-                497
-              ],
-              "distance": 247.19425559668656,
-              "response": "(497, 497)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                499,
-                499
-              ],
-              "distance": 246.05080776132397,
-              "response": "(499, 499)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
                 728
               ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                5,
-                728
-              ],
-              "distance": 404.0,
-              "response": "(409.5, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
-            },
-            {
-              "predicted_coords": [
-                5,
-                728
-              ],
-              "distance": 404.0,
-              "response": "(409.5, 728)",
+              "distance": 1.0,
+              "response": "(410, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -1600,306 +1600,306 @@
       ],
       "image_file": "images/small_circle.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                500
-              ],
-              "distance": 228.0021929719098,
-              "response": "(410, 500)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
-            },
-            {
-              "predicted_coords": [
-                500,
-                500
-              ],
-              "distance": 245.48930730278255,
-              "response": "(500, 500)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
-            }
-          ],
-          "num_passes": 3
-        },
-        "sonnet": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
-            }
-          ],
-          "num_passes": 3
-        },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                672
-              ],
-              "distance": 56.0,
-              "response": "(409, 672)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                409,
-                672
-              ],
-              "distance": 56.0,
-              "response": "(409, 672)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                409,
-                673
-              ],
-              "distance": 55.0,
-              "response": "(409, 673)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                500
-              ],
-              "distance": 228.0021929719098,
-              "response": "(410, 500)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                409,
-                501
-              ],
-              "distance": 227.0,
-              "response": "(409, 501)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
             {
               "predicted_coords": [
                 407,
-                745
-              ],
-              "distance": 17.11724276862369,
-              "response": "(407, 745)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
-            },
-            {
-              "predicted_coords": [
-                410,
-                728
-              ],
-              "distance": 1.0,
-              "response": "(410, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
-            },
-            {
-              "predicted_coords": [
-                410,
-                730
+                729
               ],
               "distance": 2.23606797749979,
-              "response": "(410, 730)",
+              "response": "(407, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
+            },
+            {
+              "predicted_coords": [
+                403,
+                730
+              ],
+              "distance": 6.324555320336759,
+              "response": "(403, 730)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
+            },
+            {
+              "predicted_coords": [
+                400,
+                729
+              ],
+              "distance": 9.055385138137417,
+              "response": "(400, 729)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
             }
           ],
           "num_passes": 3
         },
-        "qwen3-vl": {
+        "gpt-5.5": {
           "predictions": [
             {
               "predicted_coords": [
-                507,
-                498
+                409,
+                729
               ],
-              "distance": 250.0079998720041,
-              "response": "(507, 498)",
+              "distance": 1.0,
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
             },
             {
               "predicted_coords": [
-                507,
-                512
+                410,
+                729
               ],
-              "distance": 237.19190542680835,
-              "response": "(507, 512)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
             },
             {
               "predicted_coords": [
-                496,
-                501
+                410,
+                729
               ],
-              "distance": 243.10080213771406,
-              "response": "(496, 501)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
             }
           ],
           "num_passes": 3
         },
-        "glm-4.6v": {
+        "gpt-5.6-terra": {
           "predictions": [
             {
               "predicted_coords": [
-                410,
-                728
+                409,
+                729
               ],
               "distance": 1.0,
-              "response": "(410, 728)",
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
-            },
-            {
-              "predicted_coords": [
-                5,
-                728
-              ],
-              "distance": 404.0,
-              "response": "(409.5, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
             },
             {
               "predicted_coords": [
                 410,
-                728
+                729
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
               ],
               "distance": 1.0,
-              "response": "(410, 728)",
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
+            }
+          ],
+          "num_passes": 3
+        },
+        "fable5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -1915,197 +1915,45 @@
       ],
       "image_file": "images/top_right_square.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
             {
               "predicted_coords": [
-                696,
+                684,
                 283
               ],
-              "distance": 1.0,
-              "response": "(696, 283)",
+              "distance": 11.0,
+              "response": "(684, 283)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
             },
             {
               "predicted_coords": [
-                696,
-                194
-              ],
-              "distance": 89.00561780022652,
-              "response": "(696, 194)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
-            },
-            {
-              "predicted_coords": [
-                696,
-                194
-              ],
-              "distance": 89.00561780022652,
-              "response": "(696, 194)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
-            }
-          ],
-          "num_passes": 3
-        },
-        "sonnet": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                695,
-                284
-              ],
-              "distance": 1.0,
-              "response": "(695, 284)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
-            },
-            {
-              "predicted_coords": [
-                694,
-                284
-              ],
-              "distance": 1.4142135623730951,
-              "response": "(694, 284)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
-            },
-            {
-              "predicted_coords": [
-                695,
-                284
-              ],
-              "distance": 1.0,
-              "response": "(695, 284)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
-            }
-          ],
-          "num_passes": 3
-        },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                660,
-                322
-              ],
-              "distance": 52.40229002629561,
-              "response": "(660, 322)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                660,
-                315
-              ],
-              "distance": 47.4236228055175,
-              "response": "(660, 315)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                660,
-                310
-              ],
-              "distance": 44.204072210600685,
-              "response": "(660, 310)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                696,
+                682,
                 283
               ],
-              "distance": 1.0,
-              "response": "(696, 283)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                696,
-                283
-              ],
-              "distance": 1.0,
-              "response": "(696, 283)",
+              "distance": 13.0,
+              "response": "(682, 283)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
             },
             {
               "predicted_coords": [
-                696,
+                687,
                 282
               ],
-              "distance": 1.4142135623730951,
-              "response": "(696, 282)",
+              "distance": 8.06225774829855,
+              "response": "(687, 282)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
             }
           ],
           "num_passes": 3
         },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                660,
-                287
-              ],
-              "distance": 35.22782990761707,
-              "response": "(660, 287)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                660,
-                267
-              ],
-              "distance": 38.48376280978771,
-              "response": "(660, 267)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
-            {
-              "predicted_coords": [
-                660,
-                256
-              ],
-              "distance": 44.204072210600685,
-              "response": "(660, 256)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
+        "gpt-5.5": {
           "predictions": [
             {
               "predicted_coords": [
@@ -2116,7 +1964,7 @@
               "response": "(696, 283)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
             },
             {
               "predicted_coords": [
@@ -2127,7 +1975,7 @@
               "response": "(696, 283)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
             },
             {
               "predicted_coords": [
@@ -2138,83 +1986,235 @@
               "response": "(696, 283)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
             }
           ],
           "num_passes": 3
         },
-        "qwen3-vl": {
+        "gpt-5.6-terra": {
           "predictions": [
             {
               "predicted_coords": [
-                819,
-                197
+                696,
+                283
               ],
-              "distance": 150.90394295710104,
-              "response": "(819, 197)",
+              "distance": 1.0,
+              "response": "(696, 283)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
             },
             {
               "predicted_coords": [
-                819,
-                201
+                696,
+                283
               ],
-              "distance": 148.66068747318505,
-              "response": "(819, 201)",
+              "distance": 1.0,
+              "response": "(696, 283)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
             },
             {
               "predicted_coords": [
-                819,
-                196
+                696,
+                283
               ],
-              "distance": 151.47607071745688,
-              "response": "(819, 196)",
+              "distance": 1.0,
+              "response": "(696, 283)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
             }
           ],
           "num_passes": 3
         },
-        "glm-4.6v": {
+        "gpt-5.6-luna": {
           "predictions": [
             {
               "predicted_coords": [
-                750,
-                190
+                696,
+                283
               ],
-              "distance": 108.04628637764465,
-              "response": "(750, 190)",
+              "distance": 1.0,
+              "response": "(696, 283)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
             },
             {
               "predicted_coords": [
-                790,
-                290
+                696,
+                283
               ],
-              "distance": 95.25754563287887,
-              "response": "(790, 290)",
+              "distance": 1.0,
+              "response": "(696, 283)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
             },
             {
               "predicted_coords": [
-                819,
-                190
+                695,
+                283
               ],
-              "distance": 155.0,
-              "response": "(819, 190)",
+              "distance": 0.0,
+              "response": "(695, 283)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-sol": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                696,
+                283
+              ],
+              "distance": 1.0,
+              "response": "(696, 283)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
+            },
+            {
+              "predicted_coords": [
+                696,
+                283
+              ],
+              "distance": 1.0,
+              "response": "(696, 283)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                696,
+                283
+              ],
+              "distance": 1.0,
+              "response": "(696, 283)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                696,
+                285
+              ],
+              "distance": 2.23606797749979,
+              "response": "(696, 285)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
+            },
+            {
+              "predicted_coords": [
+                695,
+                285
+              ],
+              "distance": 2.0,
+              "response": "(695, 285)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                696,
+                285
+              ],
+              "distance": 2.23606797749979,
+              "response": "(696, 285)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                696,
+                286
+              ],
+              "distance": 3.1622776601683795,
+              "response": "(696, 286)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                696,
+                286
+              ],
+              "distance": 3.1622776601683795,
+              "response": "(696, 286)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
+            },
+            {
+              "predicted_coords": [
+                696,
+                286
+              ],
+              "distance": 3.1622776601683795,
+              "response": "(696, 286)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
+            }
+          ],
+          "num_passes": 3
+        },
+        "fable5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                695,
+                283
+              ],
+              "distance": 0.0,
+              "response": "(695, 283)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
+            },
+            {
+              "predicted_coords": [
+                695,
+                283
+              ],
+              "distance": 0.0,
+              "response": "(695, 283)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
+            },
+            {
+              "predicted_coords": [
+                695,
+                285
+              ],
+              "distance": 2.0,
+              "response": "(695, 285)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3
@@ -2230,45 +2230,45 @@
       ],
       "image_file": "images/transparent_button.png",
       "models": {
-        "gemini3-flash": {
+        "gpt-5.4-mini": {
           "predictions": [
             {
               "predicted_coords": [
-                500,
+                410,
                 729
               ],
-              "distance": 91.00549433962765,
-              "response": "(500, 729)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170620"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844"
             },
             {
               "predicted_coords": [
                 409,
-                728
+                729
               ],
-              "distance": 0.0,
-              "response": "(409, 728)",
+              "distance": 1.0,
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170652"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851"
             },
             {
               "predicted_coords": [
                 410,
-                728
+                729
               ],
-              "distance": 1.0,
-              "response": "(410, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_gemini3-flash_custom_20251218_170730"
+              "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856"
             }
           ],
           "num_passes": 3
         },
-        "sonnet": {
+        "gpt-5.5": {
           "predictions": [
             {
               "predicted_coords": [
@@ -2279,7 +2279,7 @@
               "response": "(409, 728)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170754"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945"
             },
             {
               "predicted_coords": [
@@ -2290,7 +2290,7 @@
               "response": "(409, 728)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170818"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036"
             },
             {
               "predicted_coords": [
@@ -2301,148 +2301,72 @@
               "response": "(409, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_sonnet_custom_20251218_170839"
+              "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137"
             }
           ],
           "num_passes": 3
         },
-        "opus": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                763
-              ],
-              "distance": 35.0,
-              "response": "(409, 763)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_opus_custom_20251218_170904"
-            },
-            {
-              "predicted_coords": [
-                409,
-                753
-              ],
-              "distance": 25.0,
-              "response": "(409, 753)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_opus_custom_20251218_170927"
-            },
-            {
-              "predicted_coords": [
-                409,
-                758
-              ],
-              "distance": 30.0,
-              "response": "(409, 758)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_opus_custom_20251218_170952"
-            }
-          ],
-          "num_passes": 3
-        },
-        "gemini3": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                500,
-                728
-              ],
-              "distance": 91.0,
-              "response": "(500, 728)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171019"
-            },
-            {
-              "predicted_coords": [
-                409,
-                500
-              ],
-              "distance": 228.0,
-              "response": "(409, 500)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171044"
-            },
-            {
-              "predicted_coords": [
-                499,
-                501
-              ],
-              "distance": 244.19049940568942,
-              "response": "(499, 501)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_gemini3_custom_20251218_171109"
-            }
-          ],
-          "num_passes": 3
-        },
-        "chatgpt": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                409,
-                803
-              ],
-              "distance": 75.0,
-              "response": "(409, 803)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171122"
-            },
-            {
-              "predicted_coords": [
-                409,
-                728
-              ],
-              "distance": 0.0,
-              "response": "(409, 728)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171133"
-            },
-            {
-              "predicted_coords": [
-                409,
-                752
-              ],
-              "distance": 24.0,
-              "response": "(409, 752)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_chatgpt_custom_20251218_171145"
-            }
-          ],
-          "num_passes": 3
-        },
-        "haiku": {
+        "gpt-5.6-terra": {
           "predictions": [
             {
               "predicted_coords": [
                 410,
-                728
+                729
               ],
-              "distance": 1.0,
-              "response": "(410, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_haiku_custom_20251218_171157"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149"
             },
             {
               "predicted_coords": [
                 410,
-                728
+                729
               ],
-              "distance": 1.0,
-              "response": "(410, 728)",
+              "distance": 1.4142135623730951,
+              "response": "(410, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_haiku_custom_20251218_171208"
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210"
+            }
+          ],
+          "num_passes": 3
+        },
+        "gpt-5.6-luna": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229"
             },
             {
               "predicted_coords": [
@@ -2453,72 +2377,61 @@
               "response": "(409, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_haiku_custom_20251218_171221"
+              "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238"
             }
           ],
           "num_passes": 3
         },
-        "qwen3-vl": {
+        "gpt-5.6-sol": {
           "predictions": [
             {
               "predicted_coords": [
-                484,
-                501
-              ],
-              "distance": 239.06902768865731,
-              "response": "(484, 501)",
-              "error": null,
-              "pass_number": 1,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171235"
-            },
-            {
-              "predicted_coords": [
-                476,
-                501
-              ],
-              "distance": 236.68122020980033,
-              "response": "(476, 501)",
-              "error": null,
-              "pass_number": 2,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171249"
-            },
-            {
-              "predicted_coords": [
-                484,
-                501
-              ],
-              "distance": 239.06902768865731,
-              "response": "(484, 501)",
-              "error": null,
-              "pass_number": 3,
-              "run_id": "basic_shapes_qwen3-vl_custom_20251218_171303"
-            }
-          ],
-          "num_passes": 3
-        },
-        "glm-4.6v": {
-          "predictions": [
-            {
-              "predicted_coords": [
-                507,
+                409,
                 728
               ],
-              "distance": 98.0,
-              "response": "The coordinates of the center of the transparent button are (507, 728).",
+              "distance": 0.0,
+              "response": "(409, 728)",
               "error": null,
               "pass_number": 1,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171422"
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250"
             },
             {
               "predicted_coords": [
-                507,
-                497
+                409,
+                729
               ],
-              "distance": 250.92827660508888,
-              "response": "The coordinates of the center of the transparent button are (507, 497).",
+              "distance": 1.0,
+              "response": "(409, 729)",
               "error": null,
               "pass_number": 2,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171554"
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306"
+            },
+            {
+              "predicted_coords": [
+                409,
+                729
+              ],
+              "distance": 1.0,
+              "response": "(409, 729)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318"
+            }
+          ],
+          "num_passes": 3
+        },
+        "opus5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                727
+              ],
+              "distance": 1.0,
+              "response": "(409, 727)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_opus5_custom_20260726_123338"
             },
             {
               "predicted_coords": [
@@ -2526,10 +2439,97 @@
                 728
               ],
               "distance": 0.0,
-              "response": "The center of the transparent button is located at (409, 728).",
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_opus5_custom_20260726_123405"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
               "error": null,
               "pass_number": 3,
-              "run_id": "basic_shapes_glm-4.6v_custom_20251218_171717"
+              "run_id": "basic_shapes_opus5_custom_20260726_123428"
+            }
+          ],
+          "num_passes": 3
+        },
+        "sonnet5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                727
+              ],
+              "distance": 1.0,
+              "response": "(409, 727)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123443"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123458"
+            },
+            {
+              "predicted_coords": [
+                409,
+                728
+              ],
+              "distance": 0.0,
+              "response": "(409, 728)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_sonnet5_custom_20260726_123513"
+            }
+          ],
+          "num_passes": 3
+        },
+        "fable5": {
+          "predictions": [
+            {
+              "predicted_coords": [
+                409,
+                727
+              ],
+              "distance": 1.0,
+              "response": "(409, 727)",
+              "error": null,
+              "pass_number": 1,
+              "run_id": "basic_shapes_fable5_custom_20260726_123547"
+            },
+            {
+              "predicted_coords": [
+                408,
+                727
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(408, 727)",
+              "error": null,
+              "pass_number": 2,
+              "run_id": "basic_shapes_fable5_custom_20260726_123622"
+            },
+            {
+              "predicted_coords": [
+                410,
+                727
+              ],
+              "distance": 1.4142135623730951,
+              "response": "(410, 727)",
+              "error": null,
+              "pass_number": 3,
+              "run_id": "basic_shapes_fable5_custom_20260726_123650"
             }
           ],
           "num_passes": 3

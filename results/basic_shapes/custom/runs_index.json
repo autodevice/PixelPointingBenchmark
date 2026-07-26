@@ -134,5 +134,183 @@
       "pass_number": 3,
       "timestamp": "2025-12-18T17:17:17.046075"
     }
+  ],
+  "moondream3": [
+    {
+      "run_id": "basic_shapes_moondream3_custom_20260423_041522",
+      "pass_number": 1,
+      "timestamp": "2026-04-23T04:15:22.022272"
+    },
+    {
+      "run_id": "basic_shapes_moondream3_custom_20260423_041525",
+      "pass_number": 2,
+      "timestamp": "2026-04-23T04:15:25.499917"
+    },
+    {
+      "run_id": "basic_shapes_moondream3_custom_20260423_041528",
+      "pass_number": 3,
+      "timestamp": "2026-04-23T04:15:28.876225"
+    }
+  ],
+  "gpt-5.4-mini": [
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122547",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:25:47.250159"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122553",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:25:53.970870"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122605",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:26:05.147161"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122844",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:28:44.387972"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122851",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:28:51.011026"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.4-mini_custom_20260726_122856",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:28:56.990891"
+    }
+  ],
+  "gpt-5.5": [
+    {
+      "run_id": "basic_shapes_gpt-5.5_custom_20260726_122625",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:26:25.081253"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.5_custom_20260726_122644",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:26:44.377378"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.5_custom_20260726_122945",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:29:45.441542"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.5_custom_20260726_123036",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:30:36.248503"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.5_custom_20260726_123137",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:31:37.991777"
+    }
+  ],
+  "gpt-5.6-terra": [
+    {
+      "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123149",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:31:49.518260"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123200",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:32:00.118761"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-terra_custom_20260726_123210",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:32:10.986120"
+    }
+  ],
+  "gpt-5.6-luna": [
+    {
+      "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123219",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:32:19.828064"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123229",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:32:29.052122"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-luna_custom_20260726_123238",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:32:38.389022"
+    }
+  ],
+  "gpt-5.6-sol": [
+    {
+      "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123250",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:32:50.965105"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123306",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:33:06.486555"
+    },
+    {
+      "run_id": "basic_shapes_gpt-5.6-sol_custom_20260726_123318",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:33:18.558984"
+    }
+  ],
+  "opus5": [
+    {
+      "run_id": "basic_shapes_opus5_custom_20260726_123338",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:33:38.997269"
+    },
+    {
+      "run_id": "basic_shapes_opus5_custom_20260726_123405",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:34:05.987535"
+    },
+    {
+      "run_id": "basic_shapes_opus5_custom_20260726_123428",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:34:28.810069"
+    }
+  ],
+  "sonnet5": [
+    {
+      "run_id": "basic_shapes_sonnet5_custom_20260726_123443",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:34:43.213236"
+    },
+    {
+      "run_id": "basic_shapes_sonnet5_custom_20260726_123458",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:34:58.962813"
+    },
+    {
+      "run_id": "basic_shapes_sonnet5_custom_20260726_123513",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:35:13.407369"
+    }
+  ],
+  "fable5": [
+    {
+      "run_id": "basic_shapes_fable5_custom_20260726_123547",
+      "pass_number": 1,
+      "timestamp": "2026-07-26T12:35:47.419519"
+    },
+    {
+      "run_id": "basic_shapes_fable5_custom_20260726_123622",
+      "pass_number": 2,
+      "timestamp": "2026-07-26T12:36:22.611787"
+    },
+    {
+      "run_id": "basic_shapes_fable5_custom_20260726_123650",
+      "pass_number": 3,
+      "timestamp": "2026-07-26T12:36:50.559680"
+    }
   ]
 }

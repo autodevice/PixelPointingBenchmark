@@ -106,7 +106,9 @@ class VLMEvaluator:
                 # }
             else:
                 # Default for other models (Anthropic, OpenAI, etc.)
-                completion_kwargs = {"max_tokens": 100}
+                # Reasoning models spend this budget on reasoning tokens before
+                # emitting any text, so 100 truncates them to an empty response.
+                completion_kwargs = {"max_tokens": 2000}
             
             response = litellm.completion(
                 model=self.model,
