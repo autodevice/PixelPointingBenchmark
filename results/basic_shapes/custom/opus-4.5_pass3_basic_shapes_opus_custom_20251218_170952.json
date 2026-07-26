@@ -1,26 +1,26 @@
 {
-  "run_id": "basic_shapes_haiku_custom_20251218_171221",
+  "run_id": "basic_shapes_opus_custom_20251218_170952",
   "test_suite": "basic_shapes",
-  "model": "haiku",
-  "model_id": "anthropic/claude-haiku-4-5-20251001",
+  "model": "opus-4.5",
+  "model_id": "anthropic/claude-opus-4-5-20251101",
   "screen_size": {
     "name": "custom",
     "width": 819,
     "height": 1456
   },
   "pass_number": 3,
-  "timestamp": "2025-12-18T17:12:21.733632",
+  "timestamp": "2025-12-18T17:09:52.710066",
   "metrics": {
     "total_tests": 8,
     "successful_extractions": 8,
     "extraction_rate": 100.0,
-    "mean_distance": 1.6605868943801054,
-    "median_distance": 1.8251407699364424,
-    "max_distance": 3.1622776601683795,
+    "mean_distance": 49.835263347247505,
+    "median_distance": 48.60675266669749,
+    "max_distance": 93.0,
     "min_distance": 0.0,
-    "accuracy_within_5px": 100.0,
-    "accuracy_within_10px": 100.0,
-    "accuracy_within_5_percent": 100.0
+    "accuracy_within_5px": 12.5,
+    "accuracy_within_10px": 12.5,
+    "accuracy_within_5_percent": 75.0
   },
   "results": [
     {
@@ -30,12 +30,12 @@
         409,
         728
       ],
-      "response": "(410, 730)",
+      "response": "(409, 635)",
       "predicted_coords": [
-        410,
-        730
+        409,
+        635
       ],
-      "distance": 2.23606797749979,
+      "distance": 93.0,
       "error": null,
       "image_metadata": {
         "size": [
@@ -52,12 +52,12 @@
         695,
         283
       ],
-      "response": "(696, 283)",
+      "response": "(660, 310)",
       "predicted_coords": [
-        696,
-        283
+        660,
+        310
       ],
-      "distance": 1.0,
+      "distance": 44.204072210600685,
       "error": null,
       "image_metadata": {
         "size": [
@@ -74,12 +74,12 @@
         614,
         364
       ],
-      "response": "(615, 365)",
+      "response": "(615, 330)",
       "predicted_coords": [
         615,
-        365
+        330
       ],
-      "distance": 1.4142135623730951,
+      "distance": 34.0147027033899,
       "error": null,
       "image_metadata": {
         "size": [
@@ -96,12 +96,12 @@
         409,
         728
       ],
-      "response": "(409, 728)",
+      "response": "(409, 758)",
       "predicted_coords": [
         409,
-        728
+        758
       ],
-      "distance": 0.0,
+      "distance": 30.0,
       "error": null,
       "image_metadata": {
         "size": [
@@ -118,12 +118,12 @@
         409,
         728
       ],
-      "response": "(410, 730)",
+      "response": "(409, 673)",
       "predicted_coords": [
-        410,
-        730
+        409,
+        673
       ],
-      "distance": 2.23606797749979,
+      "distance": 55.0,
       "error": null,
       "image_metadata": {
         "size": [
@@ -140,12 +140,12 @@
         204,
         1092
       ],
-      "response": "(205, 1095)",
+      "response": "(213, 1003)",
       "predicted_coords": [
-        205,
-        1095
+        213,
+        1003
       ],
-      "distance": 3.1622776601683795,
+      "distance": 89.45389874119518,
       "error": null,
       "image_metadata": {
         "size": [
@@ -162,12 +162,12 @@
         369,
         688
       ],
-      "response": "(370, 690)",
+      "response": "(370, 635)",
       "predicted_coords": [
         370,
-        690
+        635
       ],
-      "distance": 2.23606797749979,
+      "distance": 53.009433122794285,
       "error": null,
       "image_metadata": {
         "size": [
@@ -184,12 +184,12 @@
         409,
         728
       ],
-      "response": "(409, 727)",
+      "response": "(409, 728)",
       "predicted_coords": [
         409,
-        727
+        728
       ],
-      "distance": 1.0,
+      "distance": 0.0,
       "error": null,
       "image_metadata": {
         "size": [

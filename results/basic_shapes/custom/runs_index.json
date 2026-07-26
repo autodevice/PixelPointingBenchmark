@@ -16,7 +16,7 @@
       "timestamp": "2025-12-18T17:07:30.389651"
     }
   ],
-  "sonnet": [
+  "sonnet-4": [
     {
       "run_id": "basic_shapes_sonnet_custom_20251218_170754",
       "pass_number": 1,
@@ -33,7 +33,7 @@
       "timestamp": "2025-12-18T17:08:39.613788"
     }
   ],
-  "opus": [
+  "opus-4.5": [
     {
       "run_id": "basic_shapes_opus_custom_20251218_170904",
       "pass_number": 1,
@@ -84,7 +84,7 @@
       "timestamp": "2025-12-18T17:11:45.062363"
     }
   ],
-  "haiku": [
+  "haiku-4.5": [
     {
       "run_id": "basic_shapes_haiku_custom_20251218_171157",
       "pass_number": 1,

@@ -561,17 +561,29 @@
     </div>
 
     <script>
+        // Results JSON is regenerated on every benchmark run; bust the HTTP
+        // cache so the viewer never renders a stale model list.
+        const CACHE_BUST = Date.now();
+
         const MODEL_COLORS = {
-            'sonnet': 'rgb(168, 2, 15)',
-            'opus': 'rgb(255, 132, 0)',
+            'sonnet-4': 'rgb(168, 2, 15)',
+            'opus-4.5': 'rgb(255, 132, 0)',
             'gemini3': 'rgb(0, 255, 76)',
             'chatgpt': 'rgb(17, 160, 207)',
-            'haiku': 'rgb(164, 11, 224)',
+            'haiku-4.5': 'rgb(164, 11, 224)',
             'grok-4.1': 'rgb(255, 20, 147)',
             'qwen3-vl': 'rgb(34, 139, 34)',
             'glm-4.6v': 'rgb(255, 165, 0)',
             'gemini-2.5-flash': 'rgb(30, 144, 255)',
             'moondream3': 'rgb(255, 215, 0)',
+            'opus5': 'rgb(196, 92, 44)',
+            'sonnet5': 'rgb(217, 119, 87)',
+            'fable5': 'rgb(140, 60, 30)',
+            'gpt-5.4-mini': 'rgb(120, 200, 235)',
+            'gpt-5.5': 'rgb(56, 142, 184)',
+            'gpt-5.6-terra': 'rgb(90, 122, 60)',
+            'gpt-5.6-luna': 'rgb(124, 108, 190)',
+            'gpt-5.6-sol': 'rgb(230, 176, 48)',
         };
 
         const MODEL_PRICING = {
@@ -608,7 +620,7 @@
             content.innerHTML = '<div class="loading">Loading results</div>';
 
             if (testSuite === '__resolution_test__') {
-                fetch(`${dir}/test_suites.json`)
+                fetch(`${dir}/test_suites.json?v=${CACHE_BUST}`)
                     .then(response => {
                         if (!response.ok) throw new Error('test_suites.json not found');
                         return response.json();
@@ -624,7 +636,7 @@
 
                         return Promise.all(
                             sweepSuites.map(suiteName =>
-                                fetch(`${dir}/${suiteName}/custom/consolidated_results.json`)
+                                fetch(`${dir}/${suiteName}/custom/consolidated_results.json?v=${CACHE_BUST}`)
                                     .then(r => {
                                         if (!r.ok) throw new Error(`Failed to load results for ${suiteName}`);
                                         return r.json();
@@ -684,7 +696,7 @@
                 return;
             }
 
-            fetch(`${dir}/${testSuite}/custom/consolidated_results.json`)
+            fetch(`${dir}/${testSuite}/custom/consolidated_results.json?v=${CACHE_BUST}`)
                 .then(response => {
                     if (!response.ok) {
                         throw new Error(`Failed to load results for ${testSuite}. Make sure the test suite exists in the results directory.`);
@@ -1344,7 +1356,7 @@
         function loadTestSuites() {
             const dir = 'results';
             
-            fetch(`${dir}/test_suites.json`)
+            fetch(`${dir}/test_suites.json?v=${CACHE_BUST}`)
                 .then(response => {
                     if (response.ok) {
                         return response.json();

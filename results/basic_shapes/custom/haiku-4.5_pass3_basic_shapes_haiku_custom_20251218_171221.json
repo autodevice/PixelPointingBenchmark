@@ -1,23 +1,23 @@
 {
-  "run_id": "basic_shapes_haiku_custom_20251218_171157",
+  "run_id": "basic_shapes_haiku_custom_20251218_171221",
   "test_suite": "basic_shapes",
-  "model": "haiku",
+  "model": "haiku-4.5",
   "model_id": "anthropic/claude-haiku-4-5-20251001",
   "screen_size": {
     "name": "custom",
     "width": 819,
     "height": 1456
   },
-  "pass_number": 1,
-  "timestamp": "2025-12-18T17:11:57.282014",
+  "pass_number": 3,
+  "timestamp": "2025-12-18T17:12:21.733632",
   "metrics": {
     "total_tests": 8,
     "successful_extractions": 8,
     "extraction_rate": 100.0,
-    "mean_distance": 1.6116152783740212,
-    "median_distance": 1.0,
-    "max_distance": 4.242640687119285,
-    "min_distance": 1.0,
+    "mean_distance": 1.6605868943801054,
+    "median_distance": 1.8251407699364424,
+    "max_distance": 3.1622776601683795,
+    "min_distance": 0.0,
     "accuracy_within_5px": 100.0,
     "accuracy_within_10px": 100.0,
     "accuracy_within_5_percent": 100.0
@@ -30,12 +30,12 @@
         409,
         728
       ],
-      "response": "(410, 728)",
+      "response": "(410, 730)",
       "predicted_coords": [
         410,
-        728
+        730
       ],
-      "distance": 1.0,
+      "distance": 2.23606797749979,
       "error": null,
       "image_metadata": {
         "size": [
@@ -96,12 +96,12 @@
         409,
         728
       ],
-      "response": "(410, 728)",
+      "response": "(409, 728)",
       "predicted_coords": [
-        410,
+        409,
         728
       ],
-      "distance": 1.0,
+      "distance": 0.0,
       "error": null,
       "image_metadata": {
         "size": [
@@ -118,12 +118,12 @@
         409,
         728
       ],
-      "response": "(410, 728)",
+      "response": "(410, 730)",
       "predicted_coords": [
         410,
-        728
+        730
       ],
-      "distance": 1.0,
+      "distance": 2.23606797749979,
       "error": null,
       "image_metadata": {
         "size": [
@@ -140,12 +140,12 @@
         204,
         1092
       ],
-      "response": "(207, 1095)",
+      "response": "(205, 1095)",
       "predicted_coords": [
-        207,
+        205,
         1095
       ],
-      "distance": 4.242640687119285,
+      "distance": 3.1622776601683795,
       "error": null,
       "image_metadata": {
         "size": [

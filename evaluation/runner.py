@@ -12,8 +12,8 @@ from test_suites.registry import registry
 
 MODELS = {
     "gemini3-flash": "gemini/gemini-3-flash-preview",
-    "sonnet": "anthropic/claude-sonnet-4-20250514",
-    "opus": "anthropic/claude-opus-4-5-20251101",
+    "sonnet-4": "anthropic/claude-sonnet-4-20250514",
+    "opus-4.5": "anthropic/claude-opus-4-5-20251101",
     "gemini3": "gemini/gemini-3-pro-preview",
     "chatgpt": "openai/gpt-5.2",
     "gpt-5.4-mini": "openai/gpt-5.4-mini",
@@ -21,7 +21,7 @@ MODELS = {
     "gpt-5.6-terra": "openai/gpt-5.6-terra",
     "gpt-5.6-luna": "openai/gpt-5.6-luna",
     "gpt-5.6-sol": "openai/gpt-5.6-sol",
-    "haiku": "anthropic/claude-haiku-4-5-20251001",
+    "haiku-4.5": "anthropic/claude-haiku-4-5-20251001",
     "qwen3-vl": "openrouter/qwen/qwen3-vl-235b-a22b-instruct",
     "glm-4.6v": "openrouter/z-ai/glm-4.6v",
     "moondream3": "moondream/moondream3-preview",

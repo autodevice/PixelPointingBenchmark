@@ -221,10 +221,10 @@ class ResultsManager:
                 "models": {},
             }
             
-            for model in models:
-                if model not in latest_runs_by_model:
-                    continue
-                
+            # Publish every model with recorded runs, not just the ones in this
+            # invocation — otherwise each run republishes only its own models and
+            # drops previously published ones from the viewer.
+            for model in sorted(latest_runs_by_model):
                 model_runs = latest_runs_by_model[model]
                 model_predictions = []
                 

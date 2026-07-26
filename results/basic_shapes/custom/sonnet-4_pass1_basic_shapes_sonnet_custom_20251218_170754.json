@@ -1,7 +1,7 @@
 {
   "run_id": "basic_shapes_sonnet_custom_20251218_170754",
   "test_suite": "basic_shapes",
-  "model": "sonnet",
+  "model": "sonnet-4",
   "model_id": "anthropic/claude-sonnet-4-20250514",
   "screen_size": {
     "name": "custom",
